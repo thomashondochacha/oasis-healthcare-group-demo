@@ -8,7 +8,7 @@ A frontend-only demonstration of how a modern digital platform could support a m
 
 - **Public website:** https://oasis-healthcare-group-demo.vercel.app/
 - **Admin dashboard:** https://oasis-healthcare-group-demo.vercel.app/admin
-- **Source code:** https://github.com/Pefrika-dev/oasis-healthcare-group-demo
+- **Source code:** https://github.com/thomashondochacha/oasis-healthcare-group-demo
 - **Admin login:** `admin` / `demo` (demonstration only — not secure)
 
 ---
@@ -273,3 +273,8 @@ These are demonstration-level checks, not a production security or clinical audi
 ## 17. Independence notice
 
 This is an independent portfolio/engineering concept. It does not imply any existing commercial relationship with Oasis Healthcare Group. All trademarks and organisational names belong to their respective owners. Any real deployment would require written authorisation, verified content and a production-grade secure backend.
+---
+
+**Author:** Thomas Hondo Chacha — Software Engineer  
+**Website:** https://thomashondochacha.co.ke  
+**Email:** info@thomashondochacha.co.ke
